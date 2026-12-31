@@ -1,0 +1,28 @@
+Unelte REAPER
+
+Un singur addon NVDA pentru REAPER, făcut pe 31 dec. 2026 din Distors REAPER și Timp REAPER. Funcțiile noi pentru REAPER se adaugă aici, nu în addonuri separate.
+
+Folosire, când ești în REAPER
+Control Shift Alt D pornește sau oprește detectorul de distors.
+Control Shift Alt T pornește sau oprește timpul spus la derulare.
+Control Shift Alt I spune unde ești și cât durează piesa.
+La fiecare deschidere a REAPER, detectorul și timpul sunt oprite (cerut de Răzvan). Rămân pornite până le oprești sau închizi REAPER.
+
+Instalare
+Enter pe unelteReaper.nvda-addon, confirmi, repornești NVDA, apoi repornești REAPER.
+Nu șterge nimic vechi: Distors REAPER și Timp REAPER se scot de mână, din NVDA și din folderul Scripts al REAPER (cerut de Răzvan, 31 dec. 2026).
+
+Cum merge
+Unelte REAPER.lua stă în %APPDATA%\REAPER\Scripts și pornește din __startup.lua, dar tace până primește o comandă. Vorbește cu addonul prin %TEMP%\reaper_unelte.txt și %TEMP%\reaper_unelte_comenzi.txt; fiecare rând are un număr care crește.
+La dezinstalare, addonul își scoate singur scriptul din REAPER.
+
+Ce s-a reparat la distors
+Anunțurile se adunau unul după altul (la 1,5 secunde) și vorbirea rămânea în urmă; acum sunt la cel puțin 5 secunde și spun cel mult 3 piste.
+După schimbarea volumului se socotea tot cu vârfurile vechi; acum măsoară din nou.
+Două mesaje venite deodată se pierdeau.
+Vârfurile foarte scurte puteau scăpa între două citiri; acum se folosește și vârful ținut minte de REAPER.
+Bipul pentru „Poți urca” lipsea.
+Pragul a rămas: sub o jumătate de dB peste 0 nu dă alarmă (TOLERANTA, la începutul scriptului).
+
+Pentru lucru la cod
+„cod sursa.zip” are codul, workflow-ul pentru GitHub și testul (teste/test.py, REAPER și NVDA simulate). Depozitul prevăzut: razvan-raftul/Unelte-REAPER, încă nefăcut la 31 dec. 2026; până atunci addonul nu are de unde să se actualizeze și tace.
