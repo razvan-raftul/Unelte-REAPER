@@ -25,4 +25,4 @@ Bipul pentru „Poți urca” lipsea.
 Pragul a rămas: sub o jumătate de dB peste 0 nu dă alarmă (TOLERANTA, la începutul scriptului).
 
 Pentru lucru la cod
-„cod sursa.zip” are codul, workflow-ul pentru GitHub și testul (teste/test.py, REAPER și NVDA simulate). Depozitul prevăzut: razvan-raftul/Unelte-REAPER, încă nefăcut la 31 dec. 2026; până atunci addonul nu are de unde să se actualizeze și tace.
+„cod sursa.zip” are codul, workflow-ul pentru GitHub și testul (teste/test.py, REAPER și NVDA simulate). Depozitul: razvan-raftul/Unelte-REAPER, făcut pe 31 dec. 2026. Codul de lucru e acolo; fiecare push pe main publică o versiune nouă, pe care addonul o ia singur la pornirea NVDA.
